@@ -109,6 +109,7 @@ export enum Component {
   DockerHubWeb = '533c6539221ae15e3f000040',
   DockerDesktop = '636bddd6d7327366cd233ff0',
   DockerBilling = '64513ac721e02f053d0ad4b0',
+  DockerAIGovernance = '6a343b5a3a468f05c2280134',
   DockerPackageRepositories = '582c71aa40855b4d0e000240',
   DockerHubAutomatedBuilds = '5342bc9420974b775d000008',
   DockerHubSecurityScanning = '61bb4045682d750536ef4488',
@@ -121,7 +122,8 @@ export enum Component {
   TestcontainersCloud = '67dae0859f0db7157a226a19',
   DockerCloud = '6849a7d9ff590105def62138',
   DockerOffload = '691c5f959f865005ea5ce8da',
-  DockerHardenedImages = '6883dcaeb8a4e804fad86442'
+  DockerHardenedImages = '6883dcaeb8a4e804fad86442',
+  GordonAIAgent = '6a208a949c2c470603e749fd'
 }
 
 export const StateNames = new Map<string, StateCode>([

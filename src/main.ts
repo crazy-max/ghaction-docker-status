@@ -24,6 +24,7 @@ async function run() {
       [Component.DockerHubWeb, await getStatus('hub_web_threshold')],
       [Component.DockerDesktop, await getStatus('desktop_threshold')],
       [Component.DockerBilling, await getStatus('billing_threshold')],
+      [Component.DockerAIGovernance, await getStatus('ai_governance_threshold')],
       [Component.DockerPackageRepositories, await getStatus('package_repositories_threshold')],
       [Component.DockerHubAutomatedBuilds, await getStatus('hub_automated_builds_threshold')],
       [Component.DockerHubSecurityScanning, await getStatus('hub_security_scanning_threshold')],
@@ -36,7 +37,8 @@ async function run() {
       [Component.TestcontainersCloud, await getStatus('testcontainers_cloud_threshold')],
       [Component.DockerCloud, await getStatus('cloud_threshold')],
       [Component.DockerOffload, await getStatus('offload_threshold')],
-      [Component.DockerHardenedImages, await getStatus('hardened_images_threshold')]
+      [Component.DockerHardenedImages, await getStatus('hardened_images_threshold')],
+      [Component.GordonAIAgent, await getStatus('gordon_ai_agent_threshold')]
     ]);
 
     // Overall
