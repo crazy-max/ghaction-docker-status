@@ -128,6 +128,7 @@ The following inputs can be used as `step.with` keys
 | `hub_web_threshold`               | String | Defines threshold for Docker Hub web to fail the job                                |
 | `desktop_threshold`               | String | Defines threshold for Docker Desktop to fail the job                                |
 | `billing_threshold`               | String | Defines threshold for Docker Billing to fail the job                                |
+| `ai_governance_threshold`         | String | Defines threshold for Docker AI Governance to fail the job                          |
 | `package_repositories_threshold`  | String | Defines threshold for Docker Package Repositories to fail the job                   |
 | `hub_automated_builds_threshold`  | String | Defines threshold for Docker Hub Automated Builds to fail the job                   |
 | `hub_security_scanning_threshold` | String | Defines threshold for Docker Hub Security Scanning to fail the job                  |
@@ -141,6 +142,7 @@ The following inputs can be used as `step.with` keys
 | `cloud_threshold`                 | String | Defines threshold for Docker Cloud to fail the job                                  |
 | `offload_threshold`               | String | Defines threshold for Docker Offload to fail the job                                |
 | `hardened_images_threshold`       | String | Defines threshold for Docker Hardened Images to fail the job                        |
+| `gordon_ai_agent_threshold`       | String | Defines threshold for Gordon AI Agent to fail the job                               |
 
 > [!NOTE]
 > Accepted values for a threshold are `operational`, `degraded_performance`,

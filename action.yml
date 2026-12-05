@@ -25,6 +25,9 @@ inputs:
   billing_threshold:
     description: 'Defines threshold for Docker Billing to fail the job'
     required: false
+  ai_governance_threshold:
+    description: 'Defines threshold for Docker AI Governance to fail the job'
+    required: false
   package_repositories_threshold:
     description: 'Defines threshold for Docker Package Repositories to fail the job'
     required: false
@@ -63,6 +66,9 @@ inputs:
     required: false
   hardened_images_threshold:
     description: 'Defines threshold for Docker Hardened Images to fail the job'
+    required: false
+  gordon_ai_agent_threshold:
+    description: 'Defines threshold for Gordon AI Agent to fail the job'
     required: false
 
 runs:
